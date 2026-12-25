@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "starplot-art"
+version = "0.2.1"
+description = "SVG constellation art layers for StarPlot"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+requires-python = ">=3.11,<3.15"
+dependencies = ["starplot>=0.21.4,<0.24", "numpy>=1.26", "pillow>=10"]
+
+[project.scripts]
+starplot-art = "starplot_art.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+starplot_art = ["data/*"]

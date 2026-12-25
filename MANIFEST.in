@@ -1,0 +1,9 @@
+include README.md CHANGELOG.md LICENSE THIRD_PARTY_NOTICES.md
+include constellation_art.py run_demo_*.py
+include map_orion.png allsky.png all_projections.png naked_eye.png
+include src/__init__.py
+recursive-include src/starplot_art/data *
+global-exclude .DS_Store *.py[cod]
+prune tests
+prune outputs
+prune .cache

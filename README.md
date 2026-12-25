@@ -7,7 +7,7 @@
 - 自由选择星座、颜色、亮度与透明度，支持 PNG 和 SVG 导出。
 - 支持全部 13 种官方投影，包括 Mercator、ObliqueMercator、PlateCarree 和 Robinson；[查看图集](all_projections.png)。
 
-当前扩展版本为 0.2.0。最初基于 StarPlot 0.21.4 开发，现已验证兼容 StarPlot 0.22.0。
+当前扩展版本为 0.2.1。最初基于 StarPlot 0.21.4 开发，此前已验证兼容 0.22.0，现已在 macOS / Python 3.13 环境中验证兼容 StarPlot 0.23.1。
 
 ![带有星座插画的猎户座星图](map_orion.png)
 
@@ -31,7 +31,7 @@ python run_demo_map_orion_chart.py
 
 其他示例为 `run_demo_allsky.py`、`run_demo_horizon.py`、`run_demo_galaxy.py`、`run_demo_optic.py`。全部默认输出 PNG；如需 SVG，修改 export 文件名后缀即可。运行 `python run_demo_projections.py` 可生成全部 13 种投影示例，保存在 `projections/`。
 
-StarPlot 0.22.0 的肉眼视场也可直接使用：运行 `python run_demo_naked_eye.py`，生成 `naked_eye.png`（[示意图](naked_eye.png)）。仍用 `OpticPlot`，只需设置 `optic=NakedEye(fov=50)`；`NakedEye` 从 StarPlot 导入，圆形视场最大 60°。
+StarPlot 0.22.0 及以上版本的肉眼视场也可直接使用：运行 `python run_demo_naked_eye.py`，生成 `naked_eye.png`（[示意图](naked_eye.png)）。仍用 `OpticPlot`，只需设置 `optic=NakedEye(fov=50)`；`NakedEye` 从 StarPlot 导入，圆形视场最大 60°。
 
 在自己的脚本中，从 `constellation_art` 导入绘图类，并增加 `art` 配置，其余操作沿用 StarPlot：
 
@@ -67,7 +67,7 @@ Bring the constellations to life—from the Great Bear to Orion! Change the plot
 - Choose constellations, color, brightness and opacity; export PNG or SVG.
 - All 13 documented projections, including Mercator, ObliqueMercator, PlateCarree and Robinson; [view gallery](all_projections.png).
 
-Current extension version: 0.2.0. Originally developed with StarPlot 0.21.4 and now verified compatible with StarPlot 0.22.0. See the chart and projection previews above.
+Current extension version: 0.2.1. Originally developed with StarPlot 0.21.4, previously tested with 0.22.0, and now verified compatible with StarPlot 0.23.1 on macOS / Python 3.13. See the chart and projection previews above.
 
 ## Install
 
@@ -83,7 +83,7 @@ python run_demo_map_orion_chart.py
 
 This writes `map_orion.png`. Other examples: `run_demo_allsky.py`, `run_demo_horizon.py`, `run_demo_galaxy.py`, `run_demo_optic.py`. All default to PNG; change the export filename to `.svg` for SVG. Run `python run_demo_projections.py` to render all 13 projections into `projections/`.
 
-For StarPlot 0.22.0 naked-eye views, run `python run_demo_naked_eye.py` to write `naked_eye.png` ([preview](naked_eye.png)). Use `OpticPlot` with `optic=NakedEye(fov=50)`, importing `NakedEye` from StarPlot; the circular field supports up to 60 degrees.
+For naked-eye views in StarPlot 0.22.0 and later, run `python run_demo_naked_eye.py` to write `naked_eye.png` ([preview](naked_eye.png)). Use `OpticPlot` with `optic=NakedEye(fov=50)`, importing `NakedEye` from StarPlot; the circular field supports up to 60 degrees.
 
 Use the complete Python example above: import the plot class from `constellation_art`, add `art=ArtConfig(...)`, and keep your other StarPlot operations unchanged.
 

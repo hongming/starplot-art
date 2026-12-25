@@ -1,3 +1,17 @@
+# 0.2.1
+
+- 已在 macOS / Python 3.13 环境中验证兼容 StarPlot 0.23.1；与 0.22.0 对照时，原有 53 项测试均通过。
+- 五种绘图类、全部 13 种投影及 NakedEye 的代表性配置验证通过。
+- 将安装依赖范围更新为 `starplot>=0.21.4,<0.24`，修正旧 wheel 无法与 0.23.1 同时安装的问题。
+- 更新中英文 README；绘图实现、插画资源及使用方式保持不变。
+
+---
+
+- Verified compatibility with StarPlot 0.23.1 on macOS / Python 3.13; all 53 existing tests pass against both 0.22.0 and 0.23.1.
+- Validated representative configurations of all five plot classes, all 13 projections, and NakedEye.
+- Update the dependency range to `starplot>=0.21.4,<0.24`, allowing installation alongside 0.23.1.
+- Update the bilingual README; plotting implementation, artwork assets, and usage remain unchanged.
+
 # 0.2.0
 
 - 支持 StarPlot 0.22.0，并保留 0.21.4 兼容性。
